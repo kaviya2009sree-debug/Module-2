@@ -47,7 +47,8 @@ for n in range(rows):
     print()
     
     ```
-## Sample Output
+    Sample Output
+
 <img width="325" height="185" alt="image" src="https://github.com/user-attachments/assets/7d986bef-1c63-45b9-a4dd-662f5787f6fd" />
 
 
