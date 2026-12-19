@@ -17,6 +17,7 @@ print(bin(a))
 ```
 
 ## Output
+<img width="137" height="42" alt="image" src="https://github.com/user-attachments/assets/ebf83314-ff78-4491-b022-91720968e956" />
 
 
 ## Result
