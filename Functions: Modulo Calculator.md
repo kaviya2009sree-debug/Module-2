@@ -22,6 +22,7 @@ b = int(input("Enter the second number: "))
 result(a, b)
 ```
 ## Output
+<img width="287" height="178" alt="WhatsApp Image 2026-12-19 at 21 27 59" src="https://github.com/user-attachments/assets/38b410ff-7e5f-41b6-8be6-e8668e9d31f5" />
 
 ## Result
 Thus, the Python program to define a function that accepts two values and returns their modulo using the `%` operator was written and executed successfully.
