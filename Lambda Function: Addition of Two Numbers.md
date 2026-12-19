@@ -21,6 +21,7 @@ print(f(a, b))
 ```
 
 ## Output
+<img width="297" height="156" alt="WhatsApp Image 2026-12-19 at 21 28 06" src="https://github.com/user-attachments/assets/e652482d-f848-4bb8-afa6-6c5ab6ca6a84" />
 
 ## Result
 Thus, the Python program to define a lambda function that takes two arguments and returns their sum was written and executed successfully.
