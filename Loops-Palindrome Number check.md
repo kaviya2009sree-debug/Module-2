@@ -32,6 +32,7 @@ else:
     print(num, "is not a palindrome")
 ```
 ## Output
+<img width="250" height="95" alt="image" src="https://github.com/user-attachments/assets/84ce4608-413a-4556-b820-5a0b5fa83a50" />
 
 ## Result
 Thus, the Python program to check whether a given number is a palindrome using loops was written and executed successfully.
